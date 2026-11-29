@@ -27,7 +27,10 @@
     <h1>null<span class="w">wave</span><br><span class="sfx">fm1</span></h1>
     <p class="lead">Turn the FM-1 into a six-channel groovebox. Built to be played, not configured.</p>
     <div class="btns"><a class="btn solid" href="#install">Install <span class="arr">→</span></a><a class="btn" href="/fm1/quick-start/">Quick start</a></div>
-    <div class="meta">version <i>0.3-dev</i> · not released yet</div>
+    <div class="meta" id="fm1-ver">version <i>…</i></div>
+    <script>fetch('/fm1/versions.json').then(function (r) { return r.json(); }).then(function (v) {
+      document.querySelector('#fm1-ver i').textContent = v.fm1; }).catch(function () {
+      document.getElementById('fm1-ver').hidden = true; });</script>
   </div>
   <div class="stage"><div class="fm1-3d" data-mode="hero" data-screens="PLAY_MAIN,PLAY_ANALOG,PLAY_FM6,PLAY_DRUM,PLAY_CHORD,LOOP_MAIN"></div></div>
 </header>
