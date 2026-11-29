@@ -8,6 +8,7 @@
 //   <div class="fm1-3d" data-mode="hero|tour|still" data-view="three" data-on="REC,SHIFT"
 //        data-screen="LOOP_MAIN" data-screens="PLAY_MAIN,LOOP_MAIN" data-steps='[...]'></div>
 //   or from JS: const fm1 = FM1.mount(el, {view, on, screen}); fm1.set({...}); fm1.play(steps).
+// data-pick: a click on a control sends an 'fm1part' event ({detail: {name}}: KNOB1, LFO, PLAY STOP, KEYS, SCREEN ...).
 // Keys are only ever highlighted, never animated.
 // Colours come from the CSS variables --fg, --bg and --red, so both themes work.
 // prefers-reduced-motion: no draw-in, no drift, no presses; the camera and screens cut.
@@ -268,6 +269,21 @@
       addEventListener('scroll', onScroll, { passive: true }); onScroll();
     }
 
+    /* data-pick: a click finds the nearest control (within its own size) and says which */
+    const pick = 'pick' in ds;
+    if (pick) {
+      host.style.cursor = 'pointer';
+      host.addEventListener('click', e => {
+        const r = host.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+        let best = null, bd = Infinity;
+        (st.hits || []).forEach(h => { const d = Math.hypot(h.xy[0] - x, h.xy[1] - y); if (d < bd) { bd = d; best = h; } });
+        if (best && bd < Math.max(26, r.width * .055)) {
+          set({ on: best.name, press: best.name === 'SCREEN' ? '' : best.name });
+          host.dispatchEvent(new CustomEvent('fm1part', { detail: { name: best.name } }));
+        }
+      });
+    }
+
     /* visibility: only animate while on screen */
     new IntersectionObserver(es => {
       st.visible = es[0].isIntersecting;
@@ -430,6 +446,10 @@
       }
 
       const depth = o => dot(sub([o.m.c[0], o.m.c[1], o.m.c[2]], cp), f);
+      if (pick) {                        // (where each control is on the canvas now, for a click to find it)
+        st.hits = model.parts.map(o => ({ name: o.name, xy: P(o.m.c) }));
+        st.hits.push({ name: 'SCREEN', xy: P([W(418, 162)[0], TOP, W(418, 162)[1]]) });
+      }
       model.parts.slice().sort((a, b) => depth(b) - depth(a)).forEach(o => {
         const p = prog(o.delay);
         let hl = o.hl || 0, dy = 0;
