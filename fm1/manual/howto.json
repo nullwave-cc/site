@@ -1,0 +1,984 @@
+{
+ "product": "nullwave fm1",
+ "about": "Quick answers for the nullwave firmware on the M-VAVE FM-1. press: the controls to use, in order; each inner list is pressed or held together. Control names: ALGORITHM, ARP, EDIT, ENV, FX, GLO, HOME, KEYS, KNOB1, KNOB2, KNOB3, KNOB4, LFO, MASTER, OCT+, OCT-, PLAY STOP, PRESETS, REC, SAVE, SCREEN, SEL, SELECT, SEQ, SHIFT (SHIFT: OCT− or OCT+ held; KEYS: the keyboard, the text says which key). screen: what the FM-1's screen shows after.",
+ "manual": {
+  "en": "https://nullwave.cc/fm1/manual/manual.md",
+  "es": "https://nullwave.cc/fm1/manual/es/manual.md"
+ },
+ "answers": [
+  {
+   "id": "pick-a-channel-and-its-sound",
+   "group": "play",
+   "press": [
+    [
+     "ALGORITHM"
+    ],
+    [
+     "PRESETS"
+    ]
+   ],
+   "screen": "PLAY_ANALOG",
+   "title": {
+    "en": "Pick a channel and its sound",
+    "es": "Elegir un canal y su sonido"
+   },
+   "text": {
+    "en": "ALGORITHM picks one of six channels, PRESETS its sound: favourites, every engine's sounds, then yours.",
+    "es": "ALGORITHM elige uno de los seis canales, PRESETS su sonido: favoritos, los sonidos de cada motor y luego los tuyos."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#pick-a-channel-and-its-sound"
+  },
+  {
+   "id": "change-the-tempo",
+   "group": "play",
+   "press": [
+    [
+     "SELECT"
+    ],
+    [
+     "GLO",
+     "KEYS"
+    ]
+   ],
+   "screen": "PLAY_MAIN",
+   "title": {
+    "en": "Change the tempo",
+    "es": "Cambiar el tempo"
+   },
+   "text": {
+    "en": "Turn SELECT on the main screen. To tap it: hold GLO and tap G5.",
+    "es": "Gira SELECT en la pantalla principal. Para marcarlo con el dedo: sostén GLO y toca G5."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#change-the-tempo"
+  },
+  {
+   "id": "play-in-a-key-never-a-wrong-note",
+   "group": "play",
+   "press": [
+    [
+     "SEL",
+     "KEYS"
+    ],
+    [
+     "SEL"
+    ],
+    [
+     "KNOB2"
+    ],
+    [
+     "KNOB3"
+    ]
+   ],
+   "screen": "PLAY_CHORD",
+   "title": {
+    "en": "Play in a key, never a wrong note",
+    "es": "Tocar en una tonalidad, sin notas equivocadas"
+   },
+   "text": {
+    "en": "Hold SEL and press a key: the root. Tap SEL: KNOB 2 the SCALE, KNOB 3 KEYS SNAP (no wrong notes) or WHITE (the white keys play the scale, C4 the root).",
+    "es": "Sostén SEL y presiona una tecla: la tónica. Toca SEL: KNOB 2 la SCALE, KNOB 3 KEYS SNAP (sin notas equivocadas) o WHITE (las teclas blancas tocan la escala, C4 la tónica)."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#play-in-a-key-never-a-wrong-note"
+  },
+  {
+   "id": "play-chords-with-one-finger",
+   "group": "play",
+   "press": [
+    [
+     "SEL"
+    ],
+    [
+     "KNOB4"
+    ],
+    [
+     "KEYS"
+    ]
+   ],
+   "screen": "PLAY_CHORD",
+   "title": {
+    "en": "Play chords with one finger",
+    "es": "Tocar acordes con un dedo"
+   },
+   "text": {
+    "en": "Tap SEL, turn KNOB 4 CHORD to TRIAD, 7TH, 9TH, SUS4 or POWER. Each key plays a chord of the scale. Hold a black key to colour it (CHORD+).",
+    "es": "Toca SEL, gira KNOB 4 CHORD a TRIAD, 7TH, 9TH, SUS4 o POWER. Cada tecla toca un acorde de la escala. Sostén una tecla negra para darle color (CHORD+)."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#play-chords-with-one-finger"
+  },
+  {
+   "id": "change-the-octave",
+   "group": "play",
+   "press": [
+    [
+     "OCT-"
+    ],
+    [
+     "OCT+"
+    ],
+    [
+     "OCT-",
+     "OCT+"
+    ]
+   ],
+   "screen": null,
+   "title": {
+    "en": "Change the octave",
+    "es": "Cambiar de octava"
+   },
+   "text": {
+    "en": "Tap OCT− or OCT+. Both together: octave 0.",
+    "es": "Toca OCT− u OCT+. Las dos juntas: octava 0."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#change-the-octave"
+  },
+  {
+   "id": "hold-notes-on-a-drone",
+   "group": "play",
+   "press": [
+    [
+     "SHIFT",
+     "PLAY STOP"
+    ],
+    [
+     "KEYS"
+    ]
+   ],
+   "screen": "PLAY_ANALOG",
+   "title": {
+    "en": "Hold notes on (a drone)",
+    "es": "Dejar notas sonando (un drone)"
+   },
+   "text": {
+    "en": "SHIFT + PLAY: HOLD. Each key you tap stays on; tap it again to end it. SHIFT + PLAY again: all off.",
+    "es": "SHIFT + PLAY: HOLD. Cada tecla que tocas se queda sonando; tócala otra vez para terminarla. SHIFT + PLAY otra vez: todas se apagan."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#hold-notes-on-a-drone"
+  },
+  {
+   "id": "play-an-effect-live-punch-in",
+   "group": "play",
+   "press": [
+    [
+     "FX",
+     "KEYS"
+    ]
+   ],
+   "screen": "LAYER_FX",
+   "title": {
+    "en": "Play an effect live (punch-in)",
+    "es": "Tocar un efecto en vivo (punch-in)"
+   },
+   "text": {
+    "en": "Hold FX and press keys: 27 effects (loops, stutter, tape stop, sweeps …) while held. Several stack.",
+    "es": "Sostén FX y presiona teclas: 27 efectos (loops, stutter, tape stop, barridos …) mientras las sostienes. Se pueden apilar."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#play-an-effect-live-punch-in"
+  },
+  {
+   "id": "arpeggiate-a-chord",
+   "group": "play",
+   "press": [
+    [
+     "ARP"
+    ],
+    [
+     "KNOB1"
+    ],
+    [
+     "KEYS"
+    ]
+   ],
+   "screen": "PLAY_ANALOG",
+   "title": {
+    "en": "Arpeggiate a chord",
+    "es": "Arpegiar un acorde"
+   },
+   "text": {
+    "en": "Tap ARP, turn KNOB 1 MODE to UP (or any of 14 modes), hold a chord.",
+    "es": "Toca ARP, gira KNOB 1 MODE a UP (o cualquiera de 14 modos) y sostén un acorde."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#arpeggiate-a-chord"
+  },
+  {
+   "id": "roll-a-note-note-repeat",
+   "group": "play",
+   "press": [
+    [
+     "ARP",
+     "KEYS"
+    ],
+    [
+     "ARP",
+     "KNOB1"
+    ]
+   ],
+   "screen": null,
+   "title": {
+    "en": "Roll a note (note repeat)",
+    "es": "Repetir una nota (roll)"
+   },
+   "text": {
+    "en": "Hold ARP and hold keys: they repeat at ROLL (KNOB 1). OCT− held: ghost notes, OCT+: hard.",
+    "es": "Sostén ARP y sostén teclas: se repiten a la velocidad de ROLL (KNOB 1). Con OCT− sostenido: notas fantasma; con OCT+: fuertes."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#roll-a-note-note-repeat"
+  },
+  {
+   "id": "make-a-sound-move-an-lfo",
+   "group": "shape-the-sound",
+   "press": [
+    [
+     "LFO"
+    ],
+    [
+     "KNOB1"
+    ],
+    [
+     "KNOB2"
+    ],
+    [
+     "KNOB3"
+    ]
+   ],
+   "screen": "LFO_VIBRATO",
+   "title": {
+    "en": "Make a sound move (an LFO)",
+    "es": "Hacer que el sonido se mueva (un LFO)"
+   },
+   "text": {
+    "en": "Tap LFO, turn KNOB 1 PRESET: VIBRATO, TREMOLO, WOBBLE … KNOB 2 RATE how fast, KNOB 3 DEPTH how far, KNOB 4 DEST what it moves.",
+    "es": "Toca LFO, gira KNOB 1 PRESET: VIBRATO, TREMOLO, WOBBLE … KNOB 2 RATE qué tan rápido, KNOB 3 DEPTH qué tanto, KNOB 4 DEST qué mueve."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#make-a-sound-move-an-lfo"
+  },
+  {
+   "id": "make-the-filter-wobble-on-the-beat",
+   "group": "shape-the-sound",
+   "press": [
+    [
+     "LFO"
+    ],
+    [
+     "KNOB1"
+    ],
+    [
+     "KNOB2"
+    ]
+   ],
+   "screen": "LFO_WOBBLE",
+   "title": {
+    "en": "Make the filter wobble on the beat",
+    "es": "Hacer que el filtro haga wobble al ritmo"
+   },
+   "text": {
+    "en": "LFO, PRESET WOBBLE: the filter opens and closes every eighth note, in time. RATE 1/4 slower, 1/16 faster.",
+    "es": "LFO, PRESET WOBBLE: el filtro se abre y se cierra cada corchea, a tempo. RATE 1/4 más lento, 1/16 más rápido."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#make-the-filter-wobble-on-the-beat"
+  },
+  {
+   "id": "make-it-brighter-or-darker-the-filter",
+   "group": "shape-the-sound",
+   "press": [
+    [
+     "EDIT"
+    ],
+    [
+     "EDIT"
+    ],
+    [
+     "KNOB1"
+    ],
+    [
+     "KNOB2"
+    ]
+   ],
+   "screen": "PLAY_ANALOG",
+   "title": {
+    "en": "Make it brighter or darker (the filter)",
+    "es": "Hacerlo más brillante u oscuro (el filtro)"
+   },
+   "text": {
+    "en": "Tap EDIT twice for EDIT 2: KNOB 1 CUT (cutoff) darker or brighter, KNOB 2 RES (resonance) a peak, a \"wah\".",
+    "es": "Toca EDIT dos veces para EDIT 2: KNOB 1 CUT (corte) más oscuro o brillante, KNOB 2 RES (resonancia) un pico, un \"wah\"."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#make-it-brighter-or-darker-the-filter"
+  },
+  {
+   "id": "shape-how-notes-start-and-end",
+   "group": "shape-the-sound",
+   "press": [
+    [
+     "ENV"
+    ],
+    [
+     "KNOB1"
+    ],
+    [
+     "KNOB4"
+    ]
+   ],
+   "screen": "graph-env",
+   "title": {
+    "en": "Shape how notes start and end",
+    "es": "Dar forma a cómo empiezan y terminan las notas"
+   },
+   "text": {
+    "en": "Tap ENV: ATK, DEC, SUS, REL. A long ATK swells in like a pad; a short REL is a pluck.",
+    "es": "Toca ENV: ATK, DEC, SUS, REL. Un ATK largo crece como un pad; un REL corto es un pluck."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#shape-how-notes-start-and-end"
+  },
+  {
+   "id": "make-it-wider-stereo-unison",
+   "group": "shape-the-sound",
+   "press": [
+    [
+     "EDIT"
+    ],
+    [
+     "KNOB1"
+    ],
+    [
+     "EDIT"
+    ],
+    [
+     "KNOB2"
+    ],
+    [
+     "KNOB3"
+    ]
+   ],
+   "screen": "EDIT_UNI",
+   "title": {
+    "en": "Make it wider (stereo, unison)",
+    "es": "Hacerlo más ancho (estéreo, unísono)"
+   },
+   "text": {
+    "en": "EDIT's VOICE page: VCE UNI (three voices a note). VOICE 2: DETUNE spreads them in pitch, SPRD across the stereo.",
+    "es": "La página VOICE de EDIT: VCE UNI (tres voces por nota). VOICE 2: DETUNE las separa en afinación, SPRD en el estéreo."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#make-it-wider-stereo-unison"
+  },
+  {
+   "id": "detune-or-transpose-a-sound",
+   "group": "shape-the-sound",
+   "press": [
+    [
+     "EDIT"
+    ],
+    [
+     "KNOB1"
+    ],
+    [
+     "KNOB2"
+    ],
+    [
+     "KNOB3"
+    ]
+   ],
+   "screen": "EDIT_PITCH",
+   "title": {
+    "en": "Detune or transpose a sound",
+    "es": "Desafinar o transponer un sonido"
+   },
+   "text": {
+    "en": "EDIT's PITCH page: OCT (octaves), SEMI (semitones), FINE (cents, ±50).",
+    "es": "La página PITCH de EDIT: OCT (octavas), SEMI (semitonos), FINE (cents, ±50)."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#detune-or-transpose-a-sound"
+  },
+  {
+   "id": "fine-tune-a-value",
+   "group": "shape-the-sound",
+   "press": [
+    [
+     "OCT-"
+    ],
+    [
+     "KNOB2"
+    ],
+    [
+     "KNOB3"
+    ]
+   ],
+   "screen": "LFO_FINE",
+   "title": {
+    "en": "Fine-tune a value",
+    "es": "Ajustar un valor con precisión"
+   },
+   "text": {
+    "en": "Hold OCT− and turn a knob: FINE, a tenth of a step a detent, the exact value shown in its unit.",
+    "es": "Sostén OCT− y gira una perilla: FINE, un décimo de paso por clic, con el valor exacto en su unidad."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#fine-tune-a-value"
+  },
+  {
+   "id": "play-harder-for-a-brighter-sound-a-mod-slot",
+   "group": "shape-the-sound",
+   "press": [
+    [
+     "LFO",
+     "SELECT"
+    ],
+    [
+     "KNOB1"
+    ],
+    [
+     "KNOB2"
+    ],
+    [
+     "KNOB3"
+    ]
+   ],
+   "screen": "LFO_SHAPE",
+   "title": {
+    "en": "Play harder for a brighter sound (a mod slot)",
+    "es": "Tocar más fuerte para un sonido más brillante (un mod slot)"
+   },
+   "text": {
+    "en": "Hold LFO and turn SELECT to MOD 1: SRC VEL, DEST CUT, AMT 40.",
+    "es": "Sostén LFO y gira SELECT hasta MOD 1: SRC VEL, DEST CUT, AMT 40."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#play-harder-for-a-brighter-sound-a-mod-slot"
+  },
+  {
+   "id": "save-a-sound-i-made",
+   "group": "shape-the-sound",
+   "press": [
+    [
+     "SAVE"
+    ],
+    [
+     "SELECT"
+    ],
+    [
+     "KNOB1"
+    ],
+    [
+     "KNOB4"
+    ]
+   ],
+   "screen": "SAVE_USER",
+   "title": {
+    "en": "Save a sound I made",
+    "es": "Guardar un sonido que hice"
+   },
+   "text": {
+    "en": "Tap SAVE, SELECT to USER: KNOB 1 a slot, KNOB 4 SAVE (turn twice).",
+    "es": "Toca SAVE, SELECT hasta USER: KNOB 1 un espacio, KNOB 4 SAVE (gíralo dos veces)."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#save-a-sound-i-made"
+  },
+  {
+   "id": "name-a-channel",
+   "group": "shape-the-sound",
+   "press": [
+    [
+     "SHIFT",
+     "SAVE"
+    ],
+    [
+     "KNOB1"
+    ],
+    [
+     "KNOB2"
+    ],
+    [
+     "SAVE"
+    ]
+   ],
+   "screen": "NAME",
+   "title": {
+    "en": "Name a channel",
+    "es": "Ponerle nombre a un canal"
+   },
+   "text": {
+    "en": "SHIFT + SAVE: KNOB 1 the cursor, KNOB 2 the letter, KNOB 3 a ready name. SAVE keeps it.",
+    "es": "SHIFT + SAVE: KNOB 1 el cursor, KNOB 2 la letra, KNOB 3 un nombre listo. SAVE lo guarda."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#name-a-channel"
+  },
+  {
+   "id": "record-a-loop",
+   "group": "record-and-loop",
+   "press": [
+    [
+     "PLAY STOP"
+    ],
+    [
+     "REC"
+    ],
+    [
+     "KEYS"
+    ],
+    [
+     "REC"
+    ]
+   ],
+   "screen": "LOOP_MAIN",
+   "title": {
+    "en": "Record a loop",
+    "es": "Grabar un loop"
+   },
+   "text": {
+    "en": "PLAY, then REC, play, REC again. Each pass adds (OVERDUB). QUANT (REC page) snaps to the steps.",
+    "es": "PLAY, luego REC, toca, REC otra vez. Cada vuelta suma (OVERDUB). QUANT (página REC) ajusta a los pasos."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#record-a-loop"
+  },
+  {
+   "id": "record-from-silence",
+   "group": "record-and-loop",
+   "press": [
+    [
+     "REC"
+    ],
+    [
+     "KEYS"
+    ],
+    [
+     "REC"
+    ]
+   ],
+   "screen": "LOOP_MAIN",
+   "title": {
+    "en": "Record from silence",
+    "es": "Grabar desde el silencio"
+   },
+   "text": {
+    "en": "Stopped, tap REC: armed. FREE: the first note starts, REC closes the loop and sets the tempo. COUNT: PLAY counts in a bar.",
+    "es": "Detenido, toca REC: listo para grabar. FREE: la primera nota empieza, REC cierra el loop y fija el tempo. COUNT: PLAY cuenta un compás antes."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#record-from-silence"
+  },
+  {
+   "id": "overdub-or-replace",
+   "group": "record-and-loop",
+   "press": [
+    [
+     "SHIFT",
+     "REC"
+    ]
+   ],
+   "screen": "LOOP_MAIN",
+   "title": {
+    "en": "Overdub or replace",
+    "es": "Sumar o reemplazar"
+   },
+   "text": {
+    "en": "SHIFT + REC: OVERDUB (each pass adds) or REPLACE (each full pass is the new take).",
+    "es": "SHIFT + REC: OVERDUB (cada vuelta suma) o REPLACE (cada vuelta completa es la nueva toma)."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#overdub-or-replace"
+  },
+  {
+   "id": "enter-steps",
+   "group": "record-and-loop",
+   "press": [
+    [
+     "SEQ",
+     "KEYS"
+    ],
+    [
+     "SEQ",
+     "SELECT"
+    ]
+   ],
+   "screen": "SEQ_DRUMS",
+   "title": {
+    "en": "Enter steps",
+    "es": "Escribir pasos"
+   },
+   "text": {
+    "en": "Hold SEQ: the keys are the 16 steps of a bar. SELECT picks the bar.",
+    "es": "Sostén SEQ: las teclas son los 16 pasos de un compás. SELECT elige el compás."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#enter-steps"
+  },
+  {
+   "id": "record-a-knob-s-movement-a-filter-sweep",
+   "group": "record-and-loop",
+   "press": [
+    [
+     "PLAY STOP"
+    ],
+    [
+     "SEQ",
+     "REC"
+    ],
+    [
+     "EDIT"
+    ],
+    [
+     "KNOB1"
+    ],
+    [
+     "REC"
+    ]
+   ],
+   "screen": "LOOP_MAIN",
+   "title": {
+    "en": "Record a knob's movement (a filter sweep)",
+    "es": "Grabar el movimiento de una perilla (un barrido de filtro)"
+   },
+   "text": {
+    "en": "With a loop playing, SEQ + REC: MOTION RECORD. Turn a knob: the move plays back every time round. Notes stay.",
+    "es": "Con un loop sonando, SEQ + REC: MOTION RECORD. Gira una perilla: el movimiento se repite en cada vuelta. Las notas no cambian."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#record-a-knob-s-movement-a-filter-sweep"
+  },
+  {
+   "id": "undo-or-redo",
+   "group": "record-and-loop",
+   "press": [
+    [
+     "EDIT",
+     "OCT-"
+    ],
+    [
+     "EDIT",
+     "OCT+"
+    ]
+   ],
+   "screen": null,
+   "title": {
+    "en": "Undo or redo",
+    "es": "Deshacer o rehacer"
+   },
+   "text": {
+    "en": "EDIT + OCT− undoes, EDIT + OCT+ redoes: recordings, clears, erased notes, knob moves.",
+    "es": "EDIT + OCT− deshace, EDIT + OCT+ rehace: grabaciones, borrados, notas borradas, movimientos de perillas."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#undo-or-redo"
+  },
+  {
+   "id": "clear-a-channel",
+   "group": "record-and-loop",
+   "press": [
+    [
+     "EDIT",
+     "REC"
+    ]
+   ],
+   "screen": null,
+   "title": {
+    "en": "Clear a channel",
+    "es": "Borrar un canal"
+   },
+   "text": {
+    "en": "EDIT + REC clears it at once (or hold REC 2 s). Undo brings it back.",
+    "es": "EDIT + REC lo borra al instante (o sostén REC 2 s). Deshacer lo trae de vuelta."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#clear-a-channel"
+  },
+  {
+   "id": "mute-solo-and-mix",
+   "group": "record-and-loop",
+   "press": [
+    [
+     "GLO",
+     "KEYS"
+    ],
+    [
+     "GLO",
+     "KNOB1"
+    ]
+   ],
+   "screen": "LAYER_GLO",
+   "title": {
+    "en": "Mute, solo and mix",
+    "es": "Silenciar, solo y mezcla"
+   },
+   "text": {
+    "en": "Hold GLO: F4–D5 mute channels 1–6, black keys F#4–F#5 solo them, KNOB 1–4 the levels of channels 1–4.",
+    "es": "Sostén GLO: F4–D5 silencian los canales 1–6, las teclas negras F#4–F#5 los ponen en solo, KNOB 1–4 los niveles de los canales 1–4."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#mute-solo-and-mix"
+  },
+  {
+   "id": "play-a-fill",
+   "group": "record-and-loop",
+   "press": [
+    [
+     "GLO",
+     "KEYS"
+    ]
+   ],
+   "screen": "LAYER_GLO",
+   "title": {
+    "en": "Play a fill",
+    "es": "Tocar un fill"
+   },
+   "text": {
+    "en": "Hold GLO: E4 a fill while held, C4 a fill on the next bar.",
+    "es": "Sostén GLO: E4 un fill mientras lo sostienes, C4 un fill en el siguiente compás."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#play-a-fill"
+  },
+  {
+   "id": "launch-a-scene",
+   "group": "scenes-and-songs-2",
+   "press": [
+    [
+     "SAVE",
+     "KEYS"
+    ]
+   ],
+   "screen": "LAYER_SAVE",
+   "title": {
+    "en": "Launch a scene",
+    "es": "Lanzar una escena"
+   },
+   "text": {
+    "en": "Hold SAVE, press a white key: that scene, when you let go (playing: at SCENE LAUNCH's point).",
+    "es": "Sostén SAVE y presiona una tecla blanca: esa escena, al soltarla (sonando: en el punto de SCENE LAUNCH)."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#launch-a-scene"
+  },
+  {
+   "id": "store-what-plays-into-a-scene",
+   "group": "scenes-and-songs-2",
+   "press": [
+    [
+     "SAVE",
+     "KEYS"
+    ]
+   ],
+   "screen": "LAYER_SAVE",
+   "title": {
+    "en": "Store what plays into a scene",
+    "es": "Guardar en una escena lo que suena"
+   },
+   "text": {
+    "en": "Hold SAVE and hold a white key 1 s: SCENE 3 STORED.",
+    "es": "Sostén SAVE y sostén una tecla blanca 1 s: SCENE 3 STORED."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#store-what-plays-into-a-scene"
+  },
+  {
+   "id": "put-a-song-in-order",
+   "group": "scenes-and-songs-2",
+   "press": [
+    [
+     "SAVE"
+    ],
+    [
+     "SELECT"
+    ],
+    [
+     "KEYS"
+    ]
+   ],
+   "screen": "SAVE_CHAIN",
+   "title": {
+    "en": "Put a song in order",
+    "es": "Poner una canción en orden"
+   },
+   "text": {
+    "en": "SAVE, SELECT to CHAIN, tap scene keys: A1 A2 A2 A1 A3. F#3 deletes, G#3 undoes, A#3 sets END.",
+    "es": "SAVE, SELECT hasta CHAIN, toca teclas de escena: A1 A2 A2 A1 A3. F#3 borra, G#3 deshace, A#3 fija END."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#put-a-song-in-order"
+  },
+  {
+   "id": "record-a-song-by-playing-it",
+   "group": "scenes-and-songs-2",
+   "press": [
+    [
+     "PLAY STOP"
+    ],
+    [
+     "SAVE",
+     "KEYS"
+    ],
+    [
+     "SAVE",
+     "KEYS"
+    ]
+   ],
+   "screen": "SAVE_CHAIN",
+   "title": {
+    "en": "Record a song by playing it",
+    "es": "Grabar una canción tocándola"
+   },
+   "text": {
+    "en": "Playing, SAVE + A#: SONG REC. Each scene you launch is written in order. PLAY stops it.",
+    "es": "Sonando, SAVE + A#: SONG REC. Cada escena que lanzas se escribe en orden. PLAY la detiene."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#record-a-song-by-playing-it"
+  },
+  {
+   "id": "save-the-song",
+   "group": "scenes-and-songs-2",
+   "press": [
+    [
+     "SAVE"
+    ],
+    [
+     "SAVE"
+    ]
+   ],
+   "screen": null,
+   "title": {
+    "en": "Save the song",
+    "es": "Guardar la canción"
+   },
+   "text": {
+    "en": "Tap SAVE twice. AUTOSAVE also saves 3 s after you stop.",
+    "es": "Toca SAVE dos veces. AUTOSAVE también guarda 3 s después de detener."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#save-the-song"
+  },
+  {
+   "id": "open-settings",
+   "group": "settings-and-care",
+   "press": [
+    [
+     "HOME"
+    ]
+   ],
+   "screen": "SET_SCREEN",
+   "title": {
+    "en": "Open SETTINGS",
+    "es": "Abrir SETTINGS"
+   },
+   "text": {
+    "en": "Hold HOME (or SHIFT + GLO). SELECT turns pages, HOME tapped the next group, held again leaves.",
+    "es": "Sostén HOME (o SHIFT + GLO). SELECT cambia de página, HOME tocado el siguiente grupo, sostenido otra vez sale."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#open-settings"
+  },
+  {
+   "id": "switch-the-main-view-play-or-loop",
+   "group": "settings-and-care",
+   "press": [
+    [
+     "SHIFT",
+     "HOME"
+    ]
+   ],
+   "screen": "LOOP_MAIN",
+   "title": {
+    "en": "Switch the main view (PLAY or LOOP)",
+    "es": "Cambiar la vista principal (PLAY o LOOP)"
+   },
+   "text": {
+    "en": "SHIFT + HOME: PLAY (the sound as a wave) or LOOP (four channels and their steps).",
+    "es": "SHIFT + HOME: PLAY (el sonido como onda) o LOOP (cuatro canales y sus pasos)."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#switch-the-main-view-play-or-loop"
+  },
+  {
+   "id": "see-a-page-s-graph",
+   "group": "settings-and-care",
+   "press": [
+    [
+     "SHIFT",
+     "ENV"
+    ]
+   ],
+   "screen": "graph-env",
+   "title": {
+    "en": "See a page's graph",
+    "es": "Ver el gráfico de una página"
+   },
+   "text": {
+    "en": "SHIFT + the page's button: its graph on or off (ENV, FX, EDIT, ARP, SEL, LFO).",
+    "es": "SHIFT + el botón de la página: su gráfico sí o no (ENV, FX, EDIT, ARP, SEL, LFO)."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#see-a-page-s-graph"
+  },
+  {
+   "id": "protect-my-ears",
+   "group": "settings-and-care",
+   "press": [
+    [
+     "HOME"
+    ],
+    [
+     "SELECT"
+    ],
+    [
+     "KNOB4"
+    ]
+   ],
+   "screen": "SET_SCREEN",
+   "title": {
+    "en": "Protect my ears",
+    "es": "Proteger mis oídos"
+   },
+   "text": {
+    "en": "SETTINGS → AUDIO, KNOB 4 HP SAFE: AUTO (with headphones in), ON or OFF.",
+    "es": "SETTINGS → AUDIO, KNOB 4 HP SAFE: AUTO (con audífonos conectados), ON u OFF."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#protect-my-ears"
+  },
+  {
+   "id": "reset-the-settings-keep-my-songs",
+   "group": "settings-and-care",
+   "press": [
+    [
+     "HOME"
+    ]
+   ],
+   "screen": null,
+   "title": {
+    "en": "Reset the settings, keep my songs",
+    "es": "Restablecer los ajustes sin perder canciones"
+   },
+   "text": {
+    "en": "Hold HOME while switching on: SETTINGS RESET SONGS KEPT.",
+    "es": "Sostén HOME al encender: SETTINGS RESET SONGS KEPT."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#reset-the-settings-keep-my-songs"
+  },
+  {
+   "id": "start-over-factory-reset",
+   "group": "settings-and-care",
+   "press": [
+    [
+     "HOME"
+    ],
+    [
+     "SELECT"
+    ],
+    [
+     "KNOB1"
+    ],
+    [
+     "PLAY STOP"
+    ]
+   ],
+   "screen": "FACTORY_RESET",
+   "title": {
+    "en": "Start over (factory reset)",
+    "es": "Empezar de cero (factory reset)"
+   },
+   "text": {
+    "en": "SETTINGS → SYSTEM 2, turn KNOB 1 (RESET), hold PLAY 3 s. Every song and sound is erased.",
+    "es": "SETTINGS → SYSTEM 2, gira KNOB 1 (RESET), sostén PLAY 3 s. Se borran todas las canciones y sonidos."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#start-over-factory-reset"
+  },
+  {
+   "id": "reinstall-when-the-computer-can-t-see-it",
+   "group": "settings-and-care",
+   "press": [
+    [
+     "REC"
+    ]
+   ],
+   "screen": "UPDATE_MODE",
+   "title": {
+    "en": "Reinstall when the computer can't see it",
+    "es": "Reinstalar cuando la computadora no lo ve"
+   },
+   "text": {
+    "en": "Hold REC while switching on: update mode. The installer can write it again.",
+    "es": "Sostén REC al encender: modo de actualización. El instalador puede escribirlo de nuevo."
+   },
+   "url": "https://nullwave.cc/fm1/manual/#reinstall-when-the-computer-can-t-see-it"
+  }
+ ]
+}
