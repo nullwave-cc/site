@@ -1,0 +1,20 @@
+# nullwave
+
+> nullwave makes open-source firmware and apps for making music and learning it. nullwave fm1 turns the M-VAVE
+> FM-1 keyboard into a six-channel groovebox: fourteen instruments, loops recorded from the keys, scenes and songs.
+
+## nullwave fm1
+
+- [Manual (Markdown)](https://nullwave.cc/fm1/manual/manual.md): every button, page, knob and setting, in tables
+- [Manual in Spanish (Markdown)](https://nullwave.cc/fm1/manual/es/manual.md): el manual completo en español
+- [Quick answers (JSON)](https://nullwave.cc/fm1/manual/howto.json): "how do I" answers, each with the controls to
+  press in order and the screen shown after, in English and Spanish
+- [Manual index for agents](https://nullwave.cc/fm1/manual/llms.txt)
+
+## Pages
+
+- [nullwave fm1](https://nullwave.cc/fm1/): what it is
+- [Quick start](https://nullwave.cc/fm1/quick-start/): eleven steps from switching on to a song
+- [Installer](https://nullwave.cc/fm1/installer/): installs nullwave from Chrome or Edge over USB
+- [Editor](https://nullwave.cc/fm1/editor/): edits sounds and songs from a computer
+- [Source](https://github.com/nullwave-cc/fm1)
