@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FM-1 sounds: check and convert</title>
+<meta name="description" content="Check FM-1 sound files and packs against the FM-1 sounds standard, and convert DX7 voices and banks, in the browser.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/BalooDa2-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<style>
+  .drop{margin-top:40px;border:1px solid var(--edge);border-radius:14px;padding:44px 28px;text-align:center;transition:border-color .25s}
+  .drop.over,.drop:focus-within{border-color:var(--fg)}
+  .drop p{color:var(--dim);font-size:15px;margin-top:10px}
+  .drop .btns{justify-content:center;margin-top:22px}
+  .drop input{position:absolute;width:1px;height:1px;opacity:0}
+  .out{margin-top:40px;border-top:1px solid var(--edge)}
+  .item{padding:26px 0;border-bottom:1px solid var(--edge)}
+  .item h3{font-size:22px;font-weight:500;color:var(--fg);display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+  .item .st{font:12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
+  .item .st.ok::before{content:"● ";color:var(--fg)}
+  .item .st.bad::before{content:"● ";color:var(--red)}
+  .item .what{font:13px var(--mono);color:var(--dim);margin-top:6px}
+  .item ul{list-style:none;margin-top:12px;font-size:15px}
+  .item li{padding:3px 0}
+  .item li.bad{color:var(--fg)}
+  .item li.bad::before{content:"✕ ";color:var(--red);font-family:var(--mono)}
+  .item .layers{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .item .layer{font:12px var(--mono);border:1px solid var(--edge);border-radius:999px;padding:2px 12px;color:var(--text)}
+  .item .layer b{color:var(--fg);font-weight:400}
+  .item .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+  button.btn{background:none;color:var(--text);font-family:var(--sans);cursor:pointer}
+  button.btn:hover{color:var(--fg)}
+  .item .acts .btn{height:38px;padding:0 18px;font-size:14px}
+  .sub{margin-top:14px;border-top:1px solid var(--line)}
+  .sub div{display:grid;grid-template-columns:1.4fr 1fr 1.6fr;gap:16px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+  .sub span:first-child{color:var(--fg)}
+  .sub .m{font:12px var(--mono);color:var(--dim)}
+  .refs{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:48px;border-top:1px solid var(--edge)}
+  .refs a{padding:26px 26px 26px 0;border-bottom:1px solid var(--edge);display:block}
+  .refs a+a{padding-left:26px;border-left:1px solid var(--edge)}
+  .refs h3{font-size:19px;font-weight:500;color:var(--fg)}
+  .refs p{font-size:15px;color:var(--dim);margin-top:6px}
+  #community .sub div{grid-template-columns:1.2fr 1fr 1fr}
+  section{padding:88px 0;border-top:1px solid var(--line)}
+  header.wrap{padding-top:96px;padding-bottom:72px}
+  @media (max-width:760px){.refs{grid-template-columns:1fr}.refs a+a{padding-left:0;border-left:0}.sub div,#community .sub div{grid-template-columns:1fr}.wrap{padding:0 16px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/" aria-label="nullwave home"><picture><source media="(prefers-color-scheme: dark)" srcset="/assets/mark-dark.svg"><img src="/assets/mark-light.svg" width="30" height="30" alt=""></picture><picture><source media="(prefers-color-scheme: dark)" srcset="/assets/wordmark-dark.svg"><img src="/assets/wordmark-light.svg" height="24" style="width:auto" alt="nullwave"></picture></a>
+  <ul><li><a href="#check">Check a file</a></li><li class="wide"><a href="#makers">For firmware makers</a></li><li><a href="https://github.com/nullwave-cc/fm1-sounds-standard">Standard</a></li></ul>
+</div></nav>
+
+<header class="wrap">
+  <div class="kicker"><b>●</b> The FM-1 sounds standard</div>
+  <h1>One file.<br>Every FM-1 firmware.</h1>
+  <p class="lead">A sound made on one firmware for the M-VAVE FM-1, kept as a file and played on another. Check a sound or a pack here, see what each firmware gets from it, and turn DX7 voices into FM-1 sounds. Nothing leaves your computer.</p>
+</header>
+
+<section id="check"><div class="wrap">
+  <div class="kicker">Check and convert</div>
+  <h2>Drop a sound, a pack or a DX7 file.</h2>
+  <div class="drop" id="drop">
+    <h3 style="font-weight:500;font-size:20px;color:var(--fg)">.fm1sound.json · .fm1pack · .zip · .syx</h3>
+    <p>A sound or a pack is checked against the standard, its schema, its DX7 bytes and its samples. A DX7 voice or bank becomes FM-1 sounds.</p>
+    <div class="btns"><label class="btn solid" for="pick">Open files <span class="arr">→</span></label><input id="pick" type="file" multiple accept=".json,.fm1pack,.zip,.syx"></div>
+  </div>
+  <div class="out" id="out" hidden></div>
+</div></section>
+
+<section id="makers"><div class="wrap">
+  <div class="split">
+    <div><div class="kicker">For firmware makers</div><h2>Your firmware doesn't have to change.</h2></div>
+    <div>
+      <p class="lead" style="margin-top:0">A sound carries itself in up to three ways: a classic synthesizer's own patch (a DX7 voice), a portable description in real units (hertz, seconds, decibels), and one block for each firmware, in its own terms. Each firmware plays the best one it understands, and leaves the others' blocks as they are.</p>
+      <p class="lead">A tool on the computer can turn these files into your presets. The libraries read, check and write them for you, in JavaScript or Python, with nothing to install. Claim your firmware's id and every change to the standard waits for your say.</p>
+    </div>
+  </div>
+  <div class="refs">
+    <a href="https://github.com/nullwave-cc/fm1-sounds-standard/blob/main/spec/SPEC.md"><h3>The standard</h3><p>The three layers, packs, categories, drum kits and samples. Draft 0.2: it only ever adds keys.</p></a>
+    <a href="https://github.com/nullwave-cc/fm1-sounds-standard/tree/main/lib"><h3>The libraries</h3><p>fm1-sounds for JavaScript, fm1sounds for Python: sounds, packs and every DX7 field, tested on shared vectors.</p></a>
+    <a href="https://github.com/nullwave-cc/fm1-sounds-standard/blob/main/CONTRIBUTING.md"><h3>Take part</h3><p>Claim your firmware's id, describe your native block, add your packs to the community index.</p></a>
+  </div>
+</div></section>
+
+<section id="community"><div class="wrap">
+  <div class="kicker">Community packs</div>
+  <h2>Packs in the standard, for any firmware.</h2>
+  <p class="lead">From the standard's community index. Add yours by a pull request; every pack is downloaded and checked each week.</p>
+  <div class="sub" id="packs"><div><span class="m">Reading the index…</span></div></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="fbrand"><a href="/" aria-label="nullwave home"><picture><source media="(prefers-color-scheme: dark)" srcset="/assets/lockup-dark.svg"><img class="lockup" src="/assets/lockup-light.svg" width="562" height="200" alt="nullwave"></picture></a><p>Open-source tools for making music.</p></div>
+  <div class="fcols">
+    <div><h4><b class="nb">nullwave</b> fm1</h4><ul><li><a href="/fm1/">Overview</a></li><li><a href="/fm1/installer/">Installer</a></li><li><a href="/fm1/quick-start/">Quick start</a></li><li><a href="/fm1/manual/">Manual</a></li><li><a href="/fm1/emulator/">Emulator</a></li><li><a href="/fm1/editor/">Editor</a></li></ul></div>
+    <div><h4>Sounds</h4><ul><li><a href="/sounds/">Check a file</a></li><li><a href="https://github.com/nullwave-cc/fm1-sounds-standard">The standard</a></li><li><a href="https://github.com/nullwave-cc/fm1-sounds-standard/tree/main/lib">Libraries</a></li><li><a href="https://github.com/nullwave-cc/soundbank">nullwave soundbank</a></li></ul></div>
+    <div><h4>Open source</h4><ul><li><a href="https://github.com/nullwave-cc">GitHub</a></li><li><a href="https://github.com/nullwave-cc/fm1-sounds-standard/issues">Discuss the standard</a></li><li><a href="/#about">About</a></li></ul></div>
+  </div>
+  <div class="fbase"><span><b class="nb">nullwave</b></span><span>Not affiliated with M-VAVE. FM-1 is their keyboard; the standard is open to every firmware for it.</span></div>
+</div></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
