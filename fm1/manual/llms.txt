@@ -1,7 +1,7 @@
 # nullwave fm1 manual
 
 > nullwave is open firmware that turns the M-VAVE FM-1 keyboard into a six-channel groovebox (14 instruments, loops,
-> scenes, songs). This is its manual, version 0.1.5, in English and Spanish.
+> scenes, songs). This is its manual, version 1.0.0, in English and Spanish.
 
 The Markdown files are the whole manual, as plain text: every button, page, knob and setting in tables. Controls are
 written as printed on the FM-1 (FX, SEL, ENV, LFO, EDIT, GLO, HOME, SAVE, ARP, SEQ, PLAY, REC, OCT−, OCT+, SELECT,
