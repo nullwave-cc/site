@@ -1,11 +1,13 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 nullwave contributors
 // The FM-1 sounds standard, checked and converted in the browser (fm1-sounds, the standard's own library, copied in
-// fm1-sounds/). Nothing is uploaded: every file is read here.
+// ../lib/). Nothing is uploaded: every file is read here.
 import {
   checkPack, decodeSyx, encodeBank, encodeVoice, fromBase64, readPackZip, readSound, SoundError, toBase64, unzip,
   writePackZip, writeSound, soundFileName,
-} from "./fm1-sounds/index.js";
+} from "../lib/index.js";
 
-const RAW = "https://raw.githubusercontent.com/nullwave-cc/fm1-sounds-standard/main/";
+const RAW = "https://raw.githubusercontent.com/nullwave-cc/fm1-sounds-standard/main/";   // (the registry)
 const out = document.getElementById("out"), drop = document.getElementById("drop"), pick = document.getElementById("pick");
 let names = {};                                              // firmware id -> its name (registry/firmwares.json)
 fetch(RAW + "registry/firmwares.json").then((r) => r.json())
@@ -119,10 +121,3 @@ pick.addEventListener("change", () => { take(pick.files); pick.value = ""; });
 for (const ev of ["dragenter", "dragover"]) drop.addEventListener(ev, (e) => { e.preventDefault(); drop.classList.add("over"); });
 for (const ev of ["dragleave", "drop"]) drop.addEventListener(ev, () => drop.classList.remove("over"));
 drop.addEventListener("drop", (e) => { e.preventDefault(); take(e.dataTransfer.files); });
-
-// the community index
-const packs = document.getElementById("packs");
-fetch(RAW + "community/packs.json").then((r) => (r.ok ? r.json() : Promise.reject())).then((idx) => {
-  packs.replaceChildren(...(idx.packs ?? []).map((p) => h("div", {}, h("span", {}, h("a", { href: p.home ?? p.fm1pack ?? p.folder }, p.title)),
-    h("span", { class: "m" }, `${p.author} · ${p.license}`), h("span", { class: "m" }, (p.layers ?? []).join(" · ") + (p.for?.length ? ` · for ${p.for.join(", ")}` : "")))));
-}).catch(() => { packs.replaceChildren(h("div", {}, h("span", { class: "m" }, "The index could not be read just now. It is on GitHub, in community/packs.json."))); });

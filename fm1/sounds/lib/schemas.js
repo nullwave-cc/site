@@ -90,9 +90,6 @@ export const SOUND_SCHEMA = {
     "comment": {
       "type": "string"
     },
-    "preview": {
-      "type": "string"
-    },
     "classic": {
       "type": [
         "object",

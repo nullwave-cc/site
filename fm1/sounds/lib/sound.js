@@ -38,7 +38,7 @@ export function readSound(text) {
 
 /** a sound -> its file's text (two spaces; the standard's keys first, in its order; any other keys after) */
 export function writeSound(s) {
-  const order = ["fm1sound", "title", "author", "license", "category", "tags", "comment", "preview", "classic", "portable", "native"];
+  const order = ["fm1sound", "title", "author", "license", "category", "tags", "comment", "classic", "portable", "native"];
   const o = {};
   for (const k of order) if (k in s) o[k] = s[k];
   for (const k of Object.keys(s)) if (!(k in o)) o[k] = s[k];

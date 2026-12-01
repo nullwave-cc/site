@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2026 nullwave contributors
-// Packs: a folder or a .fm1pack zip with pack.json, LICENSE.txt, sounds/*.fm1sound.json and optional banks, samples
-// and previews. readPack() takes the pack's files (a zip's, or a folder's read by your own code), checks them all and
+// Packs: a folder or a .fm1pack zip with pack.json, LICENSE.txt, sounds/*.fm1sound.json and optional banks and
+// samples. readPack() takes the pack's files (a zip's, or a folder's read by your own code), checks them all and
 // gives the pack.json, its sounds in order and the other files; writePack() makes a .fm1pack.
 import { checkClassic } from "./dx7.js";
 import { PACK_SCHEMA } from "./schemas.js";

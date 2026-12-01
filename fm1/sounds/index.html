@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nullwave fm1 sounds</title>
+<meta name="description" content="Sounds for the M-VAVE FM-1 in one open file format: browse them, send them to your FM-1, convert DX7 patches, all in the browser.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://nullwave.cc/fm1/sounds/">
+<link rel="icon" href="/fm1/favicon.ico" sizes="any">
+<link rel="icon" href="/fm1/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/fm1/apple-touch-icon.png">
+<link rel="manifest" href="/fm1/site.webmanifest">
+<link rel="preload" href="/assets/fonts/BalooDa2-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/fm1/sounds/sounds.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/" aria-label="nullwave home"><picture><source media="(prefers-color-scheme: dark)" srcset="/assets/mark-dark.svg"><img src="/assets/mark-light.svg" width="30" height="30" alt=""></picture><picture><source media="(prefers-color-scheme: dark)" srcset="/assets/wordmark-dark.svg"><img src="/assets/wordmark-light.svg" height="24" style="width:auto" alt="nullwave"></picture></a>
+  <ul><li class="wide"><a href="/fm1/">Overview</a></li><li><a href="/fm1/installer/">Install</a></li><li class="wide"><a href="/fm1/quick-start/">Quick start</a></li><li><a href="/fm1/manual/">Manual</a></li><li><a href="/fm1/sounds/" aria-current="page">Sounds</a></li></ul>
+</div></nav>
+<div class="subnav"><div class="wrap"><span class="sn-t"><b>●</b> fm1 sounds</span><ul aria-label="Sounds"><li><a href="/fm1/sounds/" aria-current="page">Overview</a></li><li><a href="/fm1/sounds/library/">Library</a></li><li><a href="/fm1/sounds/send/">Send to FM-1</a></li><li><a href="/fm1/sounds/convert/">Convert &amp; check</a></li><li><a href="/fm1/sounds/format/">Format</a></li></ul></div></div>
+<main>
+<header class="wrap sn-hero">
+  <div class="kicker"><b>●</b> Sounds for the FM-1</div>
+  <h1>One sound file.<br>Every FM-1 firmware.</h1>
+  <p class="lead">A sound for the M-VAVE FM-1, kept as one small file. Whichever firmware your FM-1 runs, it plays what it understands from the file, so sounds can be shared between players and between firmwares. Everything here runs in your browser; nothing is uploaded.</p>
+  <div class="acts4">
+    <a href="/fm1/sounds/library/"><span class="n">01</span><h3>Browse sounds</h3><p>Find a sound by name or by what it is, then take it, a whole pack or its DX7 bank.</p><span class="go">Open the library <span class="arr">→</span></span></a>
+    <a href="/fm1/sounds/send/"><span class="n">02</span><h3>Send to your FM-1</h3><p>Connect by USB, back up what's there, then load new sounds into the user slots.</p><span class="go">Connect your FM-1 <span class="arr">→</span></span></a>
+    <a href="/fm1/sounds/convert/"><span class="n">03</span><h3>Convert a file</h3><p>Check a sound or a pack, and turn DX7 voices and banks into FM-1 sounds.</p><span class="go">Open a file <span class="arr">→</span></span></a>
+    <a href="/fm1/sounds/format/"><span class="n">04</span><h3>Read the format</h3><p>What's inside a sound file, in plain words, and the full specification.</p><span class="go">See the format <span class="arr">→</span></span></a>
+  </div>
+  <p class="note" data-designer hidden>To hear a sound and shape it, open it in the <a href="/fm1/editor/">sound designer</a>.</p>
+</header>
+
+<section class="sn-sec"><div class="wrap">
+  <div class="kicker">How it works</div>
+  <h2>One file, three ways to play it.</h2>
+  <div class="layers3">
+    <div><span class="n">classic</span><h3>A DX7 voice</h3><p>FM sounds carry the original 6-operator patch, so anything that reads DX7 voices can play them.</p></div>
+    <div><span class="n">portable</span><h3>Plain units</h3><p>Oscillators, filter and envelopes in hertz, seconds and decibels: enough for any firmware to make a close match.</p></div>
+    <div><span class="n">native</span><h3>Each firmware's own</h3><p>A block per firmware with its exact settings. A firmware uses its own block first and leaves the others alone.</p></div>
+  </div>
+  <div class="btns"><a class="btn" href="/fm1/sounds/format/">More about the format</a></div>
+</div></section>
+
+<section class="sn-sec"><div class="wrap">
+  <div class="split">
+    <div><div class="kicker">For developers</div><h2>Open, and made to be shared.</h2></div>
+    <div><p class="lead" style="margin-top:0">The format, its schemas, test files and the libraries are public. Your firmware doesn't have to change: a tool on the computer can turn these files into your presets. Claim your firmware's id and changes to the standard wait for your say.</p>
+      <div class="btns"><a class="btn solid" href="https://github.com/nullwave-cc/fm1-sounds-standard">The standard on GitHub <span class="arr">→</span></a></div></div>
+  </div>
+  <div class="refs">
+    <a href="https://github.com/nullwave-cc/fm1-sounds-standard/blob/main/spec/SPEC.md"><h3>Specification</h3><p>Every key, the three layers, packs, categories, drum kits and samples.</p></a>
+    <a href="https://github.com/nullwave-cc/fm1-sounds-standard/tree/main/lib/js"><h3>Library</h3><p>The reference library: read, check and write sounds in JavaScript, tested on shared files.</p></a>
+    <a href="https://github.com/nullwave-cc/fm1-sounds-standard/blob/main/CONTRIBUTING.md"><h3>Take part</h3><p>Add your firmware, describe its block, list your packs in the community index.</p></a>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div class="fbrand"><a href="/" aria-label="nullwave home"><picture><source media="(prefers-color-scheme: dark)" srcset="/assets/lockup-dark.svg"><img class="lockup" src="/assets/lockup-light.svg" width="562" height="200" alt="nullwave"></picture></a><p>Open-source tools for making music.</p></div>
+  <div class="fcols">
+    <div><h4><b class="nb">nullwave</b> fm1</h4><ul><li><a href="/fm1/">Overview</a></li><li><a href="/fm1/installer/">Installer</a></li><li><a href="/fm1/quick-start/">Quick start</a></li><li><a href="/fm1/manual/">Manual</a></li><li><a href="/fm1/emulator/">Emulator</a></li><li><a href="/fm1/editor/">Editor</a></li><li><a href="/fm1/sounds/">Sounds</a></li></ul></div>
+    <div><h4>Sounds</h4><ul><li><a href="/fm1/sounds/library/">Library</a></li><li><a href="/fm1/sounds/send/">Send to FM-1</a></li><li><a href="/fm1/sounds/convert/">Convert &amp; check</a></li><li><a href="/fm1/sounds/format/">Format</a></li><li><a href="https://github.com/nullwave-cc/soundbank">nullwave soundbank</a></li></ul></div>
+    <div><h4>Open source</h4><ul><li><a href="https://github.com/nullwave-cc">GitHub</a></li><li><a href="https://github.com/nullwave-cc/fm1-sounds-standard">The sounds standard</a></li><li><a href="https://github.com/nullwave-cc/fm1-sounds-standard/issues">Discuss the standard</a></li><li><a href="/#about">About</a></li></ul></div>
+  </div>
+  <div class="fbase"><span>nullwave</span><span>Not affiliated with M-VAVE. FM-1 is their keyboard; the sounds standard is open to every firmware for it.</span></div>
+</div></footer>
+<script type="module" src="/fm1/sounds/designer.js"></script>
+</body>
+</html>
