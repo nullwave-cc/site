@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>nullwave fm1</title>
-<meta name="description" content="nullwave fm1: firmware that turns the M-VAVE FM-1 into a six-channel groovebox.">
+<meta name="description" content="nullwave fm1: firmware for the M-VAVE FM-1 with no fixed tracks. Six channels, each any sound and any length, launched live as scenes.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
@@ -25,7 +25,7 @@
   <div class="reveal">
     <div class="kicker"><b>●</b> Firmware for the M-VAVE FM-1</div>
     <h1>null<span class="w">wave</span><br><span class="sfx">fm1</span></h1>
-    <p class="lead">Turn the FM-1 into a six-channel groovebox. Built to be played, not configured.</p>
+    <p class="lead">No fixed tracks. Six channels, each any sound and any length: layer them, then launch them live.</p>
     <div class="btns"><a class="btn solid" href="#install">Install <span class="arr">→</span></a><a class="btn" href="/fm1/quick-start/">Quick start</a></div>
     <div class="meta" id="fm1-ver">version <i>…</i></div>
     <script>fetch('/fm1/versions.json').then(function (r) { return r.json(); }).then(function (v) {
@@ -36,7 +36,7 @@
 </header>
 
 <section id="chans"><div class="wrap">
-  <div class="reveal"><div class="kicker">Six channels</div><h2>Six equal channels. Any sound on any of them.</h2><p class="lead">No fixed drum track. Any channel can be a synth, a drum kit, a sampler or a MIDI output, and each one plays up to six notes at once.</p></div>
+  <div class="reveal"><div class="kicker">What's different</div><h2>No fixed tracks.</h2><p class="lead">Any of the six channels can be a synth, a drum kit, a sampler or a MIDI output, so you can run two kits or six synths. Each one loops its own length, from one to eight bars, so phrases and polyrhythms layer freely. Put them together in scenes and launch them live.</p></div>
   <div class="chans reveal"><div><span class="n">ch 1</span><span class="e">BASS</span></div><div><span class="n">ch 2</span><span class="e">ARP</span></div><div><span class="n">ch 3</span><span class="e">LEAD</span></div><div><span class="n">ch 4</span><span class="e">KEYS</span></div><div><span class="n">ch 5</span><span class="e">PAD</span></div><div><span class="n">ch 6</span><span class="e">DRUMS</span></div></div>
   <p class="fine reveal">A song, named your way: <span style="white-space:nowrap">SHIFT + SAVE</span> renames any channel.</p>
 </div></section>
@@ -44,14 +44,14 @@
 <section id="play"><div class="wrap">
   <div class="reveal"><div class="kicker">Made for playing</div><h2>Everything within reach of two hands.</h2></div>
   <div class="tour">
-    <div class="stick"><div class="fm1-3d" data-mode="tour" data-screens="PLAY_MAIN,FM6_OPERATOR,PLAY_FM6,LOOP_MAIN,SEQ_DRUMS,LAYER_FX,LAYER_SAVE"></div></div>
+    <div class="stick"><div class="fm1-3d" data-mode="tour" data-screens="LAYER_SAVE,LOOP_MAIN,SEQ_DRUMS,PLAY_MAIN,FM6_OPERATOR,PLAY_FM6,LAYER_FX"></div></div>
     <div class="feats">
+      <div data-feature data-on="SAVE,KEYS" data-screen="LAYER_SAVE" data-view="14,52,2050,500,330"><h3>Scenes and songs</h3><p>Put patterns together in scenes and launch them live with SAVE and a key. Chain scenes into songs, and keep eight songs on the FM-1. <span style="white-space:nowrap">SHIFT + SAVE</span> gives a channel its own name.</p></div>
+      <div data-feature data-on="REC,SCREEN" data-screen="LOOP_MAIN" data-view="0,50,2050,500,330"><h3>Press REC to record</h3><p>Stopped, REC waits for your first note; playing, it records at once. While you play or record, the screen shows LOOP: four channels and their steps, each pattern one to eight bars long.</p></div>
       <div data-feature data-on="SCREEN,KEYS" data-screen="PLAY_MAIN" data-view="-14,46,2050,500,330"><h3>PLAY is home</h3><p>The sound wave of what you're playing, with the chord name under it. <span style="white-space:nowrap">SHIFT + HOME</span> switches to LOOP and back.</p></div>
       <div data-feature data-on="KNOB1,KNOB2,KNOB3,KNOB4,SCREEN" data-screen="FM6_OPERATOR" data-view="10,46,2050,500,330"><h3>Four knobs, every screen</h3><p>The four knobs always change what you see on the screen. No menus to dig through mid-song.</p></div>
       <div data-feature data-on="SELECT,PRESETS,ALGORITHM,SCREEN" data-screen="PLAY_FM6" data-view="-8,48,2050,500,330"><h3>Fourteen engines</h3><p>Pick a channel, pick a sound. From analog, FM and supersaw stacks to granular, physical models, samples and drums.</p></div>
-      <div data-feature data-on="REC,SCREEN" data-screen="LOOP_MAIN" data-view="0,50,2050,500,330"><h3>Press REC to record</h3><p>Stopped, REC waits for your first note; playing, it records at once. While you play or record, the screen shows LOOP: four channels and their steps, each pattern one to eight bars long.</p></div>
       <div data-feature data-on="FX,KEYS" data-screen="LAYER_FX" data-view="-18,40,2050,500,330"><h3>Punch-ins while you play</h3><p>Hold FX and the keys become 27 punch-in effects, from loop repeats and filter sweeps to EQ kills, while the pattern keeps playing.</p></div>
-      <div data-feature data-on="SAVE,KEYS" data-screen="LAYER_SAVE" data-view="14,52,2050,500,330"><h3>Scenes and songs</h3><p>Put patterns together in scenes and launch them live with SAVE and a key. Chain scenes into songs, and keep eight songs on the FM-1. <span style="white-space:nowrap">SHIFT + SAVE</span> gives a channel its own name.</p></div>
     </div>
   </div>
 </div></section>
