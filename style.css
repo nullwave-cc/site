@@ -78,6 +78,47 @@ section{padding:128px 0;border-top:1px solid var(--line)}
 .fm1-3d canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .hero-2 .fm1-3d{aspect-ratio:3/2}
 
+/* app screens on devices: pre-made images of real screenshots on iPhone 17 Pro, iPad Pro and
+   MacBook Pro shapes (assets/create/*-dark|light.webp, made by the mock-up script). */
+.mock{display:block}
+.mock img{display:block;width:100%;height:auto}
+.trio{position:relative}
+.hero .stage .trio{max-width:1040px;margin:24px auto 0}
+.trio .m-mac{width:82%;margin-left:auto;margin-right:2%}
+.trio .m-ipad{position:absolute;left:0;bottom:0;width:41%}
+.trio .m-iphone{position:absolute;right:0;bottom:0;width:15.5%}
+.pair{display:flex;justify-content:center;align-items:flex-start;gap:4%}
+.pair .m-iphone{width:44%}
+.pair .m-iphone+.m-iphone{margin-top:14%}
+.devs{display:grid;grid-template-columns:.8fr 1.3fr 1.7fr;gap:48px;align-items:end;margin-top:64px}
+.devs figure{display:grid;gap:22px}
+.devs .m-iphone{width:82%;justify-self:center}
+.devs figcaption,.shotnote{font:12px var(--mono);letter-spacing:.06em;color:var(--faint)}
+.devs figcaption b{display:block;font:500 19px/1.3 var(--sans);letter-spacing:0;color:var(--text);margin-bottom:6px}
+.devs figcaption span{display:block;font:15px/1.6 var(--sans);letter-spacing:0;color:var(--dim)}
+.land-fig{margin:64px auto 0;max-width:900px;display:grid;gap:18px}
+.shotnote{margin-top:22px;text-align:center}
+
+/* home hero slider: one slide per product, tabs underneath */
+.hs-track{display:grid}
+.hs-slide{grid-area:1/1;width:100%;opacity:0;visibility:hidden;transition:opacity .7s var(--ease),visibility 0s .7s}
+.hs-slide.on{opacity:1;visibility:visible;transition:opacity .7s var(--ease),visibility 0s}
+.hs-t{margin:0;font-size:clamp(42px,6.6vw,80px);line-height:1;letter-spacing:-.01em;font-weight:500;max-width:none}
+.hs-nav{display:flex;gap:0;margin-top:8px;margin-bottom:40px;border-top:1px solid var(--edge)}
+.hs-nav button{all:unset;cursor:pointer;flex:1;max-width:260px;padding:16px 24px 0 0;display:grid;gap:4px;font:13px var(--mono);letter-spacing:.06em;color:var(--faint);position:relative}
+.hs-nav button b{font:500 17px/1.3 var(--sans);letter-spacing:0;color:var(--dim)}
+.hs-nav button[aria-selected="true"] b{color:var(--fg)}
+.hs-nav button::before{content:"";position:absolute;left:0;top:-1px;height:1px;width:0;background:var(--red)}
+.hs-nav button[aria-selected="true"]::before{width:100%;transition:width var(--hs-t,9s) linear}
+.hs-nav.paused button[aria-selected="true"]::before{transition:none}
+.hs-nav button:focus-visible b{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:4px}
+@media (prefers-reduced-motion: reduce){.hs-slide,.hs-slide.on{transition:none}}
+@media(max-width:860px){
+  .devs{grid-template-columns:1fr;gap:56px}
+  .devs .m-iphone{width:46%}
+  .hs-nav button{padding-right:12px}
+}
+
 /* lists in rows, divided by lines */
 .rows{margin-top:56px;border-top:1px solid var(--edge)}
 .row{display:grid;grid-template-columns:64px 1.1fr 1.6fr 150px;gap:24px;align-items:baseline;padding:30px 0;border-bottom:1px solid var(--edge);position:relative}
@@ -114,11 +155,6 @@ a.row:hover::after{width:100%}
 .feats [data-feature].on{opacity:1;border-color:var(--red)}
 .feats h3{font-size:24px;letter-spacing:0;margin-bottom:10px}
 .feats p{max-width:26em}
-
-/* screens */
-.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
-.shot img{width:100%;aspect-ratio:1;border:1px solid var(--edge);border-radius:12px;height:auto;background:#000}
-.shot span{display:block;font:12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--faint);margin-top:12px}
 
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border-top:1px solid var(--edge)}
@@ -176,7 +212,6 @@ footer em{font:11px var(--mono);font-style:normal;letter-spacing:.06em;text-tran
   .chans{grid-template-columns:repeat(3,1fr)}
   .chans div:nth-child(4){border-left:0}
   .chans div:nth-child(n+4){border-top:1px solid var(--edge)}
-  .shots{grid-template-columns:repeat(2,1fr)}
   .tour{grid-template-columns:1fr;gap:0}
   .tour .stick{top:64px;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
   .tour .fm1-3d{aspect-ratio:16/10}
@@ -184,3 +219,96 @@ footer em{font:11px var(--mono);font-style:normal;letter-spacing:.06em;text-tran
   footer .wrap{grid-template-columns:1fr}
   .fcols{grid-template-columns:1fr 1fr}
 }
+
+/* lineup: "Where it runs" on the create page. iPhone, iPad and Mac side by side on one baseline,
+   sized so each reads at a glance, each with its name and one line under it. */
+.lineup{display:grid;grid-template-columns:.39fr 1.09fr 1.39fr;grid-template-rows:auto auto;column-gap:clamp(20px,3vw,44px);row-gap:0;margin-top:56px}
+.lu{display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:20px}
+.lu .mock{align-self:end}
+.lu figcaption{border-top:1px solid var(--edge);padding-top:14px;font-size:14px;color:var(--dim);line-height:1.45}
+.lu figcaption b{display:block;font-weight:600;font-size:17px;color:var(--fg);margin-bottom:2px}
+@media(max-width:860px){
+  .lineup{grid-template-columns:.42fr 1fr;grid-template-rows:auto auto auto auto}
+  .lu.mac{grid-column:1/-1;grid-row:1/3;margin-bottom:48px}
+  .lu.iphone,.lu.ipad{grid-row:3/5}
+}
+.row .pi{display:inline-block;width:28px;height:28px;vertical-align:-6px;margin-right:12px}
+.row .pi img{width:100%;height:100%}
+
+/* compact heroes: text and picture side by side, so both fit in the first screen */
+.hero-2{padding-top:72px;padding-bottom:48px;gap:48px}
+.hero-2 h1,.hero-2 .hs-t{font-size:clamp(40px,5.4vw,72px)}
+.hero-2 .lead{margin-top:16px}
+.hero-2 .btns{margin-top:28px}
+.hero-2 .stage .trio{max-width:none;margin:0}
+.hero-2 .shotnote{margin-top:12px}
+.hero-2 .stage .note{margin-top:4px}
+.hs .hero-2{padding-bottom:24px}
+.hero-2 .cmark{width:44px;height:44px;margin-bottom:20px}
+@media (min-width:861px) and (max-height:820px){.hero-2{padding-top:48px;padding-bottom:32px}}
+@media(max-width:860px){.hero-2{padding-top:40px;padding-bottom:32px;gap:28px}}
+.kicker .pmark{display:inline-block;width:30px;height:30px;flex:none}
+.kicker .pmark img{width:100%;height:100%}
+.hs-nav{align-items:flex-start}
+.hs-nav .hs-pp{all:unset;cursor:pointer;margin-left:auto;margin-top:16px;width:36px;height:36px;border:1px solid var(--edge);border-radius:50%;display:grid;place-items:center;color:var(--dim);transition:border-color .25s,color .25s}
+.hs-nav .hs-pp:hover,.hs-nav .hs-pp:focus-visible{border-color:var(--fg);color:var(--fg)}
+.hs-nav .hs-pp svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hs-nav .hs-pp .pl{display:none}
+.hs-nav .hs-pp[aria-pressed="true"] .pz{display:none}
+.hs-nav .hs-pp[aria-pressed="true"] .pl{display:inline}
+
+/* scrolly: "How it works" on the create page. Steps scroll on the left; the phone stays put on
+   the right and shows the screen for the step at the middle of the window. On narrow screens the
+   phone sticks under the nav and the steps scroll up below it. */
+.scrolly{--ph:min(74vh,700px);display:grid;grid-template-columns:1fr minmax(260px,.9fr);gap:64px;margin-top:24px}
+.sc-steps{display:grid}
+.sc-step{min-height:72vh;display:grid;align-content:center;grid-template-columns:44px 1fr;column-gap:12px;opacity:.32;transition:opacity .5s var(--ease)}
+.sc-step:first-child{min-height:56vh}
+.sc-step:last-child{min-height:60vh}
+.sc-step.on{opacity:1}
+.sc-step .n{font:12px/2.6 var(--mono);color:var(--faint);transition:color .4s}
+.sc-step.on .n{color:var(--red)}
+.sc-step h3{font-size:clamp(26px,2.6vw,34px);color:var(--fg)}
+.sc-step p{grid-column:2;margin-top:10px;font-size:17px;max-width:34em}
+.sc-media{position:sticky;top:calc(64px + (100vh - 64px) / 2 - min(39vh,370px));height:min(78vh,740px);display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;gap:32px}
+.sc-phone{display:grid;justify-items:center;align-items:center}
+.sc-phone>*{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(14px) scale(.985);transition:opacity .5s var(--ease),transform .5s var(--ease),visibility 0s .5s}
+.sc-phone>.on{opacity:1;visibility:visible;transform:none;transition:opacity .5s var(--ease),transform .5s var(--ease),visibility 0s}
+.sc-phone .mock img{height:var(--ph);width:auto;max-width:100%;object-fit:contain}
+.sc-rail{list-style:none;display:grid;gap:14px}
+.sc-rail a{display:block;width:8px;height:8px;border-radius:50%;background:var(--edge);transition:background .3s,transform .3s}
+.sc-rail a:hover,.sc-rail a:focus-visible{background:var(--dim)}
+.sc-rail a[aria-current]{background:var(--red);transform:scale(1.35)}
+.sc-rail a::after{display:none}
+.sc-rail span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion: reduce){.sc-step,.sc-phone>*,.sc-phone>.on{transition:none}}
+@media(max-width:860px){
+  .scrolly{--ph:min(50vh,470px);grid-template-columns:1fr;gap:0}
+  .sc-media{order:-1;top:64px;height:min(56vh,520px);z-index:2;background:var(--bg);padding:12px 0 16px;box-shadow:0 18px 18px -14px var(--bg)}
+  .sc-step{min-height:44vh;align-content:start;padding-top:8px}
+  .sc-step:last-child{min-height:40vh}
+  .sc-step p{font-size:16px}
+}
+
+/* screens: the FM-1 screens on the fm1 page, as a scroll tour (scrolly.js, same as create's "How it
+   works"): the list scrolls, one big screen in an outlined bezel stays put and follows it, and a
+   Dark / Light switch (screens.js) under it flips every screen to that theme. */
+.scr .sc-media{grid-template-columns:auto auto}
+.scr-stage{display:grid;gap:20px;justify-items:center}
+.scr-bezel{width:min(42vw,74vh,500px);padding:16px;border-radius:26px;border:1px solid var(--fg);background:var(--bg)}
+.scr-glass{border-radius:10px;overflow:hidden;aspect-ratio:1;outline:1px solid var(--edge)}
+.scr-glass>*{height:auto}
+.scr-glass img{width:100%;height:auto;display:block}
+.scr-theme{display:inline-flex;border:1px solid var(--edge);border-radius:999px;padding:3px}
+.scr-theme button{all:unset;cursor:pointer;font:12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--faint);padding:8px 14px;border-radius:999px;transition:background .25s,color .25s}
+.scr-theme button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+.scr-theme button:focus-visible{outline:1px solid var(--red)}
+@media(max-width:860px){
+  .scr-bezel{width:min(72vw,40vh);padding:10px;border-radius:20px}
+  .scr .sc-media{height:auto}
+  .scr-stage{gap:10px}
+}
+.st-media{display:grid}
+.st-media>*{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .5s var(--ease),visibility 0s .5s}
+.st-media>.on{opacity:1;visibility:visible;transition:opacity .5s var(--ease),visibility 0s}
+@media (prefers-reduced-motion: reduce){.st-media>*,.st-media>.on{transition:none}}

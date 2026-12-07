@@ -116,3 +116,55 @@ shows its first step, a tour cuts between features, and the camera never moves o
 
 Slow and eased (`--ease`), 0.6–1s. Only the camera, the knobs and the screen move; the keys stay
 still. Everything turns off under `prefers-reduced-motion`.
+
+## App screens on devices
+
+Real screenshots of the apps, set into iPhone 17 Pro, iPad Pro and MacBook Pro shapes drawn to their
+real proportions as thin line outlines (white lines in dark, black in light, details in grey), the
+same style as the FM-1 line drawing, are pre-made images in `/assets/<app>/` as `NAME-dark.webp` and
+`NAME-light.webp`, shown with `<picture class="mock">` so they follow the theme. The Mac image has
+its own menu bar and window around the app (grey window buttons, so no colours outside the palette),
+in English and Spanish (`mac-song-en`, `mac-song-es`). No Apple bezel files are used.
+
+| Class | Use |
+|---|---|
+| `.trio` | Mac, iPad and iPhone together (`.m-mac`, `.m-ipad`, `.m-iphone`) |
+| `.pair` | Two iPhones, the second set lower |
+| `.devs` | Three devices side by side with captions |
+| `.land-fig` | One wide image (iPhone in landscape) with a caption |
+
+To refresh them, take new simulator screenshots (9:41 status bar, a real song) and run the mock-up
+script again (`mockline.py SHOTS_DIR OUT_DIR`, kept with the raw shots, outside this repo).
+
+## FM-1 screens
+
+The fm1 page shows its real screens as a scroll tour (`.scrolly.scr`, same `scrolly.js` as the
+create page): the screen list scrolls, one big screen in an outlined bezel stays put and follows it,
+and a Dark / Light switch under it (`/assets/screens.js`, `[data-screens]`) flips every screen to
+that theme.
+
+## Home slider
+
+The home hero is a slider (`.hs`): each product is a `.hs-slide`, the tabs in `.hs-nav` switch them.
+It moves on by itself every 7 seconds; picking a tab jumps there and the timer starts again. The round button at the end of the tabs pauses and plays it. It only
+waits while a keyboard user is focused inside it or the tab is hidden.
+
+## Device lineup
+
+"Where it runs" on the create page shows all three devices at once (`.lineup`): iPhone, iPad and
+MacBook Pro on one baseline, small to big, each with its name and one line under it. On narrow
+screens the Mac goes on top and the iPhone and iPad share the row below. No tabs: every device is
+always visible.
+
+## Scroll tour
+
+"How it works" on the create page is a scroll tour (`[data-scrolly]`, `/assets/scrolly.js`): steps
+(`.sc-step`) scroll on the left, the phone (`.sc-media`) stays put on the right and shows the screen
+of the step that crosses the middle of the window. On narrow screens the phone sticks under the nav
+and the steps scroll up below it. The dots in `.sc-rail` jump to a step. Each step has its own real
+app screen (`/assets/create/step-<n>-<name>-dark|light.webp`), taken on the iPhone simulator and
+framed with mock.py; never reuse a generic screen for a step.
+
+## Copy
+
+Short. One line per step or point; a heading and at most two short sentences per section.
